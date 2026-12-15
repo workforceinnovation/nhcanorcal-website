@@ -2,17 +2,18 @@
 
 Website for the National Hispanic Construction Alliance NorCal (nhcanorcal.org).
 
-Right now this repo holds a single "coming soon" page in `public/index.html` (the logo is embedded in it). The full members site will replace it here later, likely built with Supabase (member sign-up and login) and hosted on Vercel.
+Right now this repo holds a single "coming soon" page in `public/index.html` (the logo is embedded in it). The full members site will replace it here later, likely built with Supabase (member sign-up and login) and hosted on Netlify.
 
-## Put the placeholder live with Vercel
+## Put the placeholder live with Netlify (free)
 
-1. Sign in at https://vercel.com with GitHub (make sure Vercel can see the workforceinnovation organization) and click **Add New → Project**.
-2. Import this repo. Leave the framework as **Other** and deploy. Vercel serves the `public` folder.
-3. In the project, open **Settings → Domains** and add `nhcanorcal.org` (and `www.nhcanorcal.org`).
-4. Vercel shows the exact DNS records to add. In GoDaddy, open **My Products → nhcanorcal.org → DNS**, then:
-   - set the **A** record named **@** to the value Vercel shows (remove GoDaddy's "Parked" A record),
-   - set the **CNAME** record named **www** to the value Vercel shows.
-5. Do not change the **MX** or email **TXT** records, so info@nhcanorcal.org keeps working.
-6. Wait up to an hour. Vercel adds HTTPS automatically.
+1. Go to https://app.netlify.com and sign up with GitHub.
+2. Click **Add new site → Import an existing project → GitHub**. If you don't see this repo, click the link to configure the Netlify app on GitHub and give it access to the **workforceinnovation** organization (this repo only is fine).
+3. Pick `nhcanorcal-website` and click **Deploy**. Settings come from `netlify.toml`, so there is nothing to change.
+4. Open the site in Netlify, go to **Domain management → Add a domain**, and type `nhcanorcal.org`. Choose to keep your current DNS provider (GoDaddy).
+5. Netlify shows the exact DNS records. In GoDaddy, open **My Products → nhcanorcal.org → DNS**, then:
+   - set the **A** record named **@** to the IP Netlify shows (delete GoDaddy's "Parked" A record),
+   - set the **CNAME** record named **www** to your `something.netlify.app` address.
+6. Do not change the **MX** or email **TXT** records, so info@nhcanorcal.org keeps working.
+7. Wait up to an hour. Netlify adds HTTPS automatically.
 
 Any change pushed to `main` goes live automatically.
