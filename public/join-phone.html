@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Join for $50 (dev)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<script>window.I18N = {"en": {"step1": "Step 1 of 2", "title": "Join for $50 a year", "perks": "T-shirt, hard-hat sticker and the full job board.", "name": "Full name", "phone": "Mobile number", "trade": "Trade", "shirt": "Shirt", "city": "City", "cont": "Continue", "step2": "Step 2 of 2", "payTitle": "How do you want to pay?", "finish": "Finish signing up", "back": "Back", "welcome": "Welcome to NHCA NorCal!", "doneNote": "We texted you a link to log in. No password needed.", "shirtTitle": "Your shirt and sticker", "shirtNote": "Pick them up at the next meetup. We will text you the date.", "seeJobs": "See the job board", "again": "Start over (mockup)", "card": "Card", "cardN": "Debit or credit, right now", "zelle": "Zelle", "zelleN": "We'll show our code", "venmo": "Venmo", "later": "Pay at the next event", "laterN": "Pending until you pay"}, "es": {"step1": "Paso 1 de 2", "title": "Hazte miembro por $50 al año", "perks": "Camiseta, calcomanía para el casco y la bolsa de trabajo completa.", "name": "Nombre completo", "phone": "Número de celular", "trade": "Oficio", "shirt": "Talla", "city": "Ciudad", "cont": "Continuar", "step2": "Paso 2 de 2", "payTitle": "¿Cómo quieres pagar?", "finish": "Terminar registro", "back": "Atrás", "welcome": "¡Bienvenido a NHCA NorCal!", "doneNote": "Te mandamos un enlace por texto para entrar. Sin contraseña.", "shirtTitle": "Tu camiseta y calcomanía", "shirtNote": "Recógelas en la próxima reunión. Te avisamos la fecha por texto.", "seeJobs": "Ver la bolsa de trabajo", "again": "Empezar de nuevo (maqueta)", "card": "Tarjeta", "cardN": "Débito o crédito, ahora mismo", "zelle": "Zelle", "zelleN": "Te mostramos nuestro código", "venmo": "Venmo", "later": "Pagar en el próximo evento", "laterN": "Quedas pendiente hasta pagar"}};</script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<div class="dev-banner">DEV PREVIEW · test site, not the live website · sample data</div>
+<div style="max-width: 480px; margin: 0 auto; min-height: calc(100vh - 31px); box-sizing: border-box; background: #f7f1e6; font-family: 'Source Sans 3', system-ui, sans-serif; color: #2a1d12; font-size: 17px; line-height: 1.45; display: flex; flex-direction: column">
+<header style="background: #1b130d; border-bottom: 3px solid #d9ab5f; padding: 14px 18px; display: flex; align-items: center; justify-content: space-between">
+  <a href="index.html" style="font-family: 'Alfa Slab One', Georgia, serif; font-size: 20px; color: #d9ab5f; text-decoration: none">NHCA NorCal</a>
+  <div class="lang-picker"></div>
+</header>
+<div style="padding: 10px 18px 0; display: flex; gap: 6px" aria-hidden="true"><div id="bar1" style="flex: 1; height: 5px; border-radius: 3px; background: #0e6f72"></div><div id="bar2" style="flex: 1; height: 5px; border-radius: 3px; background: #e3d6bf"></div></div>
+<form id="step1" style="padding: 18px; display: flex; flex-direction: column; gap: 12px; flex: 1" onsubmit="return false">
+  <div><p style="margin: 0; color: #0e6f72; font-weight: 700; font-size: 14px"><span data-i18n="step1">Step 1 of 2</span></p>
+  <h1 style="margin: 2px 0 0; font-size: 28px; line-height: 1.1" data-i18n="title">Join for $50 a year</h1>
+  <p style="margin: 6px 0 0; color: #5e4b38; font-size: 15px" data-i18n="perks">T-shirt, hard-hat sticker and the full job board.</p></div>
+  <label style="font-weight: 600; font-size: 15px"><span data-i18n="name">Full name</span><input type="text" autocomplete="name" style="display: block; width: 100%; box-sizing: border-box; margin-top: 4px; padding: 12px; border-radius: 10px; border: 1px solid #cdbb9c; background: #fff; font: 17px 'Source Sans 3', sans-serif"></label>
+  <label style="font-weight: 600; font-size: 15px"><span data-i18n="phone">Mobile number</span><input type="tel" autocomplete="tel" style="display: block; width: 100%; box-sizing: border-box; margin-top: 4px; padding: 12px; border-radius: 10px; border: 1px solid #cdbb9c; background: #fff; font: 17px 'Source Sans 3', sans-serif"></label>
+  <div style="display: flex; gap: 10px">
+    <label style="flex: 1; font-weight: 600; font-size: 15px"><span data-i18n="trade">Trade</span><select style="display: block; width: 100%; box-sizing: border-box; margin-top: 4px; padding: 12px; border-radius: 10px; border: 1px solid #cdbb9c; background: #fff; font: 17px 'Source Sans 3', sans-serif"><option>Concrete</option><option>Operator</option><option>Tile</option><option>Framing</option><option>Other</option></select></label>
+    <label style="width: 100px; font-weight: 600; font-size: 15px"><span data-i18n="shirt">Shirt</span><select style="display: block; width: 100%; box-sizing: border-box; margin-top: 4px; padding: 12px; border-radius: 10px; border: 1px solid #cdbb9c; background: #fff; font: 17px 'Source Sans 3', sans-serif"><option>M</option><option>L</option><option>XL</option><option>2XL</option></select></label>
+  </div>
+  <label style="font-weight: 600; font-size: 15px"><span data-i18n="city">City</span><input type="text" style="display: block; width: 100%; box-sizing: border-box; margin-top: 4px; padding: 12px; border-radius: 10px; border: 1px solid #cdbb9c; background: #fff; font: 17px 'Source Sans 3', sans-serif"></label>
+  <button type="button" id="next1" class="big" data-i18n="cont" style="margin-top: auto">Continue</button>
+</form>
+<div id="step2" hidden style="padding: 18px; flex-direction: column; gap: 12px; flex: 1">
+  <div><p style="margin: 0; color: #0e6f72; font-weight: 700; font-size: 14px"><span data-i18n="step2">Step 2 of 2</span></p>
+  <h1 style="margin: 2px 0 0; font-size: 28px; line-height: 1.1" data-i18n="payTitle">How do you want to pay?</h1></div>
+  <div role="radiogroup" style="display: flex; flex-direction: column; gap: 10px">
+    <button type="button" class="pay" role="radio" aria-checked="true"><b data-i18n="card">Card</b><span data-i18n="cardN">Debit or credit, right now</span></button>
+    <button type="button" class="pay" role="radio" aria-checked="false"><b data-i18n="zelle">Zelle</b><span data-i18n="zelleN">We'll show our code</span></button>
+    <button type="button" class="pay" role="radio" aria-checked="false"><b data-i18n="venmo">Venmo</b><span data-i18n="zelleN">We'll show our code</span></button>
+    <button type="button" class="pay" role="radio" aria-checked="false"><b data-i18n="later">Pay at the next event</b><span data-i18n="laterN">Pending until you pay</span></button>
+  </div>
+  <button type="button" id="next2" class="big" data-i18n="finish" style="margin-top: auto">Finish signing up</button>
+  <button type="button" id="back" class="link" data-i18n="back">Back</button>
+</div>
+<div id="step3" hidden style="padding: 28px 18px; flex-direction: column; gap: 14px; flex: 1; text-align: center; align-items: center">
+  <img src="nhca-logo.png" alt="" style="width: 120px; height: 120px; border-radius: 50%; margin-top: 12px">
+  <h1 style="margin: 0; font-size: 30px; line-height: 1.1" data-i18n="welcome">Welcome to NHCA NorCal!</h1>
+  <p style="margin: 0; color: #5e4b38" data-i18n="doneNote">We texted you a link to log in. No password needed.</p>
+  <div style="background: #fff; border: 1px solid #e3d6bf; border-radius: 14px; padding: 16px; width: 100%; box-sizing: border-box; text-align: left">
+    <p style="margin: 0; font-weight: 700" data-i18n="shirtTitle">Your shirt and sticker</p>
+    <p style="margin: 4px 0 0; color: #5e4b38; font-size: 15px" data-i18n="shirtNote">Pick them up at the next meetup. We will text you the date.</p>
+  </div>
+  <a href="board.html" class="big" data-i18n="seeJobs" style="margin-top: auto; width: 100%; box-sizing: border-box; text-decoration: none; display: block">See the job board</a>
+  <button type="button" id="again" class="link" data-i18n="again">Start over (mockup)</button>
+</div>
+</div>
+<style>body{background:#e8dcc6}header .lang-list{right:12px}
+.big{background:#0e6f72;color:#fff;border:0;font:700 19px "Source Sans 3",sans-serif;padding:16px;border-radius:999px;min-height:56px;cursor:pointer;text-align:center}
+.link{background:none;border:0;color:#0a5355;font:700 16px "Source Sans 3",sans-serif;min-height:44px;cursor:pointer}
+.pay{text-align:left;padding:12px 16px;border-radius:12px;min-height:56px;cursor:pointer;font-family:"Source Sans 3",sans-serif;color:#2a1d12;background:#fff;border:1px solid #cdbb9c}
+.pay b{display:block;font-size:18px}.pay span{display:block;font-size:15px;color:#5e4b38}.pay[aria-checked=true]{background:#e0f0ef;border:2px solid #0e6f72}
+#step2:not([hidden]),#step3:not([hidden]){display:flex}</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var $=function(id){return document.getElementById(id);};
+  function go(n){$('step1').hidden=n!==1;$('step2').hidden=n!==2;$('step3').hidden=n!==3;$('bar2').style.background=n>=2?'#0e6f72':'#e3d6bf';window.scrollTo(0,0);}
+  $('next1').onclick=function(){go(2);};$('next2').onclick=function(){go(3);};$('back').onclick=function(){go(1);};$('again').onclick=function(){go(1);};
+  document.querySelectorAll('.pay').forEach(function(p){p.onclick=function(){document.querySelectorAll('.pay').forEach(function(q){q.setAttribute('aria-checked',q===p);});};});
+});
+</script>
+</body>
+</html>

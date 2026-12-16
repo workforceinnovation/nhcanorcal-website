@@ -1,0 +1,13 @@
+body{margin:0;background:#f7f1e6}
+a{color:#0e6f72}a:hover{color:#0a5355}
+h1,h2,h3{font-family:"Alfa Slab One",Georgia,serif;font-weight:400}
+.dev-banner{background:#2bb7bb;color:#120c08;text-align:center;font:700 14px "Source Sans 3",sans-serif;padding:6px 12px}
+header{position:relative;z-index:40}
+.lang-btn{display:flex;align-items:center;gap:8px;background:none;border:1px solid #bba78a;color:#efe2c8;border-radius:999px;padding:6px 12px;font:600 14px "Source Sans 3",sans-serif;min-height:40px;cursor:pointer}
+.lang-btn img{border-radius:2px;object-fit:cover}
+.lang-list{position:absolute;top:calc(100% + 6px);right:max(16px,calc((100% - 1200px)/2 + 24px));z-index:50;width:min(340px,calc(100% - 32px));box-sizing:border-box;max-height:70vh;overflow-y:auto;background:#fff;color:#2a1d12;border-radius:12px;box-shadow:0 16px 40px rgba(0,0,0,.35);padding:8px}
+.lang-title{margin:6px 10px 8px;font:700 13px "Source Sans 3",sans-serif;color:#6b5844}
+.lang-list [role=option]{display:flex;align-items:center;gap:12px;width:100%;border:0;border-radius:8px;padding:8px 10px;min-height:44px;cursor:pointer;color:#2a1d12;font:16px "Source Sans 3",sans-serif;background:transparent;text-align:left}
+.lang-list [role=option]:hover{background:#f3ece0}
+.lang-list img{border-radius:2px;object-fit:cover;flex:none;box-shadow:0 0 0 1px #e3d6bf}
+.lang-list span{line-height:1.2}.lang-list strong,.lang-list small{display:block}.lang-list small{font-size:13px;color:#6b5844}
