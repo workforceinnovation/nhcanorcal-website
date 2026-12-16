@@ -1,0 +1,9 @@
+{
+  "git": {
+    "deploymentEnabled": {
+      "claude/*": false,
+      "mvp": false,
+      "mvp/*": false
+    }
+  }
+}
