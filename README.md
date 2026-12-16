@@ -17,3 +17,11 @@ Right now this repo holds a single "coming soon" page in `public/index.html` (th
 7. Wait up to an hour. Netlify adds HTTPS automatically.
 
 Any change pushed to `main` goes live automatically.
+
+## Branches and the dev site
+
+- `main` = production (nhcanorcal.org, the live placeholder). Only merge here when the board approves.
+- `dev` = test site (dev.nhcanorcal.org once the domain is added in Vercel). Merge here to try ideas.
+- `claude/*` and `mvp/*` = work branches. Vercel does not build these (see `vercel.json`), so nothing on them is ever public.
+
+Flow: work branch → pull request into `dev` → check dev.nhcanorcal.org → pull request from `dev` into `main`.
